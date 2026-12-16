@@ -1,4 +1,8 @@
-# Kabin360: Bedene Duyarlı Sanal Deneme Kabini
+# AnthroVTON (Kabin360)
+
+*Multi-View Size-Aware Virtual Try-On via Biometric Calibration and Biomechanical Fit Estimation*
+
+**Çok açılı, bedene duyarlı sanal deneme kabini**
 
 **Bir ürünün sana hangi bedende nasıl oturacağını, satın almadan önce gösterir.**
 
