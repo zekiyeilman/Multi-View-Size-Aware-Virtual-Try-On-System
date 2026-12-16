@@ -1,6 +1,6 @@
 # AnthroVTON (Kabin360)
 
-*Multi-View Size-Aware Virtual Try-On via Biometric Calibration and Biomechanical Fit Estimation*
+*Multi-View Size-Aware Virtual Try-On via Biometric Calibration and Physics-Based Fit Estimation*
 
 **Çok açılı, bedene duyarlı sanal deneme kabini**
 
